@@ -1,0 +1,1 @@
+While delete the instructor detail make sure to set null the instructor_detail_id in Instuctor table.

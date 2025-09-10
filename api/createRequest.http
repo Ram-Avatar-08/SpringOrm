@@ -1,0 +1,10 @@
+POST http://localhost:8080/instructors
+Content-Type: application/json
+
+{
+    "firstName":"Rukku",
+    "lastName":"Raina",
+    "email":"ruk@gmail.com",
+    "youtubeChannel":"https://yt.com/ram",
+    "hobby":"Playing Cricket"
+}
